@@ -1,197 +1,344 @@
-<section class="intro">
-    <h2>📖 Introdução</h2>
-    <p>
-        Os sistemas de saúde variam bastante entre os países. Enquanto alguns
-        oferecem atendimento universal financiado por impostos, outros dependem
-        principalmente de seguros privados. Esta página compara os sistemas de
-        saúde do Brasil, Estados Unidos, Canadá e Japão.
-    </p>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Comparação dos Sistemas de Saúde</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    color:#cbd5e1;
+}
+
+.hero{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+.hero p{
+    color:#d1d5db;
+    margin-top:15px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 28px;
+    background:#0ea5e9;
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+}
+
+section{
+    margin-top:60px;
+}
+
+section h2{
+    margin-bottom:20px;
+    border-left:5px solid #38bdf8;
+    padding-left:15px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:25px;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.card ul{
+    margin-left:20px;
+}
+
+.card li{
+    margin-bottom:8px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:rgba(255,255,255,0.08);
+    border-radius:15px;
+    overflow:hidden;
+}
+
+th{
+    background:#0284c7;
+}
+
+th,td{
+    padding:15px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:rgba(255,255,255,0.05);
+}
+
+.chart-box{
+    background:rgba(255,255,255,0.08);
+    padding:20px;
+    border-radius:20px;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#94a3b8;
+    margin-top:50px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<h1>🌎 Sistemas de Saúde pelo Mundo</h1>
+
+<p>
+Brasil, Estados Unidos, Canadá e Japão
+</p>
+
+</header>
+
+<div class="hero">
+
+<p>
+Comparação dos principais indicadores de saúde,
+cobertura médica, expectativa de vida,
+vantagens e desafios de cada país.
+</p>
+
+<a href="#comparacao" class="btn">
+Ver Comparação
+</a>
+
+</div>
+
+<div class="container">
+
+<section id="comparacao">
+
+<h2>🏥 Sistemas de Saúde</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🇧🇷 Brasil</h3>
+
+<p><b>Sistema:</b> SUS</p>
+
+<ul>
+<li>Atendimento gratuito</li>
+<li>Cobertura universal</li>
+<li>Vacinação em massa</li>
+<li>Transplantes gratuitos</li>
+<li>Filas em alguns serviços</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🇺🇸 Estados Unidos</h3>
+
+<p><b>Sistema:</b> Predominantemente Privado</p>
+
+<ul>
+<li>Tecnologia avançada</li>
+<li>Hospitais de referência mundial</li>
+<li>Grande investimento em pesquisa</li>
+<li>Custos elevados</li>
+<li>Sem cobertura universal</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🇨🇦 Canadá</h3>
+
+<p><b>Sistema:</b> Público</p>
+
+<ul>
+<li>Cobertura universal</li>
+<li>Alta qualidade</li>
+<li>Financiado por impostos</li>
+<li>Boa expectativa de vida</li>
+<li>Filas para especialistas</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🇯🇵 Japão</h3>
+
+<p><b>Sistema:</b> Universal</p>
+
+<ul>
+<li>Alta expectativa de vida</li>
+<li>Acesso rápido</li>
+<li>Hospitais modernos</li>
+<li>Baixa mortalidade infantil</li>
+<li>Grande eficiência</li>
+</ul>
+</div>
+
+</div>
+
 </section>
 
 <section>
-    <h2>📊 Indicadores Gerais</h2>
 
-    <table>
-        <tr>
-            <th>País</th>
-            <th>População</th>
-            <th>Expectativa de Vida</th>
-            <th>Cobertura Universal</th>
-        </tr>
-        <tr>
-            <td>Brasil</td>
-            <td>203 milhões</td>
-            <td>76 anos</td>
-            <td>Sim</td>
-        </tr>
-        <tr>
-            <td>Estados Unidos</td>
-            <td>340 milhões</td>
-            <td>77 anos</td>
-            <td>Não</td>
-        </tr>
-        <tr>
-            <td>Canadá</td>
-            <td>41 milhões</td>
-            <td>82 anos</td>
-            <td>Sim</td>
-        </tr>
-        <tr>
-            <td>Japão</td>
-            <td>124 milhões</td>
-            <td>85 anos</td>
-            <td>Sim</td>
-        </tr>
-    </table>
+<h2>📊 Comparação Geral</h2>
+
+<table>
+
+<tr>
+<th>País</th>
+<th>Sistema</th>
+<th>Cobertura</th>
+<th>Expectativa de Vida</th>
+</tr>
+
+<tr>
+<td>Brasil</td>
+<td>SUS</td>
+<td>Universal</td>
+<td>76 anos</td>
+</tr>
+
+<tr>
+<td>EUA</td>
+<td>Privado</td>
+<td>Parcial</td>
+<td>77 anos</td>
+</tr>
+
+<tr>
+<td>Canadá</td>
+<td>Público</td>
+<td>Universal</td>
+<td>82 anos</td>
+</tr>
+
+<tr>
+<td>Japão</td>
+<td>Universal</td>
+<td>Universal</td>
+<td>85 anos</td>
+</tr>
+
+</table>
+
 </section>
 
 <section>
-    <h2>💰 Gastos com Saúde</h2>
 
-    <table>
-        <tr>
-            <th>País</th>
-            <th>Gasto Aproximado por Pessoa/Ano</th>
-        </tr>
-        <tr>
-            <td>Brasil</td>
-            <td>US$ 1.500</td>
-        </tr>
-        <tr>
-            <td>Estados Unidos</td>
-            <td>US$ 13.000</td>
-        </tr>
-        <tr>
-            <td>Canadá</td>
-            <td>US$ 6.500</td>
-        </tr>
-        <tr>
-            <td>Japão</td>
-            <td>US$ 5.000</td>
-        </tr>
-    </table>
+<h2>📈 Expectativa de Vida</h2>
+
+<div class="chart-box">
+<canvas id="grafico"></canvas>
+</div>
+
 </section>
 
 <section>
-    <h2>🏥 Vantagens e Desvantagens</h2>
 
-    <div class="cards">
+<h2>🏆 Conclusão</h2>
 
-        <div class="card">
-            <h3>🇧🇷 Brasil</h3>
+<p>
+O Japão apresenta os melhores resultados em expectativa de vida.
+O Canadá possui um sistema público muito eficiente.
+O Brasil se destaca pelo SUS, um dos maiores sistemas públicos do mundo.
+Os Estados Unidos lideram em tecnologia médica, mas enfrentam desafios relacionados ao custo do atendimento.
+</p>
 
-            <h4>Vantagens</h4>
-            <ul>
-                <li>Atendimento gratuito pelo SUS</li>
-                <li>Vacinação ampla</li>
-                <li>Transplantes gratuitos</li>
-                <li>Atendimento de emergência universal</li>
-            </ul>
-
-            <h4>Desvantagens</h4>
-            <ul>
-                <li>Filas longas</li>
-                <li>Falta de profissionais em algumas regiões</li>
-                <li>Diferenças entre estados e municípios</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h3>🇺🇸 Estados Unidos</h3>
-
-            <h4>Vantagens</h4>
-            <ul>
-                <li>Tecnologia médica avançada</li>
-                <li>Hospitais de referência mundial</li>
-                <li>Grande investimento em pesquisa</li>
-            </ul>
-
-            <h4>Desvantagens</h4>
-            <ul>
-                <li>Custos muito altos</li>
-                <li>Nem todos possuem seguro</li>
-                <li>Dívidas médicas são comuns</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h3>🇨🇦 Canadá</h3>
-
-            <h4>Vantagens</h4>
-            <ul>
-                <li>Cobertura universal</li>
-                <li>Boa qualidade de atendimento</li>
-                <li>Menor desigualdade de acesso</li>
-            </ul>
-
-            <h4>Desvantagens</h4>
-            <ul>
-                <li>Filas para especialistas</li>
-                <li>Alguns serviços possuem espera prolongada</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h3>🇯🇵 Japão</h3>
-
-            <h4>Vantagens</h4>
-            <ul>
-                <li>Alta expectativa de vida</li>
-                <li>Acesso rápido a consultas</li>
-                <li>Grande quantidade de hospitais</li>
-            </ul>
-
-            <h4>Desvantagens</h4>
-            <ul>
-                <li>Custos crescentes devido ao envelhecimento populacional</li>
-                <li>Necessidade de contribuição para o seguro</li>
-            </ul>
-        </div>
-
-    </div>
 </section>
 
-<section>
-    <h2>🏆 Ranking Geral</h2>
+</div>
 
-    <table>
-        <tr>
-            <th>Posição</th>
-            <th>País</th>
-            <th>Destaque</th>
-        </tr>
-        <tr>
-            <td>🥇 1º</td>
-            <td>Japão</td>
-            <td>Maior expectativa de vida</td>
-        </tr>
-        <tr>
-            <td>🥈 2º</td>
-            <td>Canadá</td>
-            <td>Excelente sistema público</td>
-        </tr>
-        <tr>
-            <td>🥉 3º</td>
-            <td>Brasil</td>
-            <td>Maior sistema público gratuito do mundo</td>
-        </tr>
-        <tr>
-            <td>4º</td>
-            <td>Estados Unidos</td>
-            <td>Tecnologia avançada, porém muito caro</td>
-        </tr>
-    </table>
-</section>
+<footer>
 
-<section>
-    <h2>🎯 Conclusão</h2>
+Projeto Educacional • Sistemas de Saúde • 2026
 
-    <p>
-        O Japão apresenta os melhores resultados em expectativa de vida e
-        eficiência. O Canadá combina qualidade e acesso universal.
-        O Brasil se destaca pelo SUS, que atende milhões de pessoas
-        gratuitamente, mas enfrenta desafios de infraestrutura e filas.
-        Já os Estados Unidos possuem a medicina mais avançada do mundo,
-        porém com custos elevados e sem cobertura universal.
-    </p>
-</section>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+
+new Chart(
+document.getElementById('grafico'),
+{
+type:'bar',
+data:{
+labels:['Brasil','EUA','Canadá','Japão'],
+datasets:[{
+label:'Expectativa de Vida',
+data:[76,77,82,85]
+}]
+},
+options:{
+responsive:true
+}
+}
+);
+
+</script>
+
+</body>
+</html>
