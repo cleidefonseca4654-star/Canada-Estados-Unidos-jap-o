@@ -1,27 +1,186 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Site</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comparação dos Sistemas de Saúde</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:#f4f4f4;
+        color:#333;
+    }
+
+    header{
+        background:#0066cc;
+        color:white;
+        text-align:center;
+        padding:30px;
+    }
+
+    .container{
+        max-width:1200px;
+        margin:30px auto;
+        padding:20px;
+    }
+
+    .cards{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+    }
+
+    .card{
+        background:white;
+        border-radius:12px;
+        padding:20px;
+        box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        transition:0.3s;
+    }
+
+    .card:hover{
+        transform:translateY(-5px);
+    }
+
+    h2{
+        margin-bottom:10px;
+    }
+
+    ul{
+        margin-left:20px;
+        margin-top:10px;
+    }
+
+    table{
+        width:100%;
+        border-collapse:collapse;
+        background:white;
+        margin-top:30px;
+        box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    th, td{
+        padding:12px;
+        border:1px solid #ddd;
+        text-align:center;
+    }
+
+    th{
+        background:#0066cc;
+        color:white;
+    }
+
+    footer{
+        text-align:center;
+        padding:20px;
+        margin-top:30px;
+        background:#222;
+        color:white;
+    }
+</style>
 </head>
 <body>
 
-    <header>
-        <h1>Bem-vindo ao Meu Site</h1>
-    </header>
+<header>
+    <h1>🌎 Comparação dos Sistemas de Saúde</h1>
+    <p>Brasil, Estados Unidos, Canadá e Japão</p>
+</header>
 
-    <main>
-        <p>Este site foi criado usando HTML, CSS e JavaScript.</p>
+<div class="container">
 
-        <button onclick="mostrarMensagem()">
-            Clique Aqui
-        </button>
+    <div class="cards">
 
-        <p id="mensagem"></p>
-    </main>
+        <div class="card">
+            <h2>🇧🇷 Brasil</h2>
+            <p><strong>Sistema:</strong> SUS</p>
+            <ul>
+                <li>Atendimento gratuito</li>
+                <li>Cobertura universal</li>
+                <li>Filas para consultas e cirurgias</li>
+                <li>Grande programa de vacinação</li>
+            </ul>
+        </div>
 
-    <script src="script.js"></script>
+        <div class="card">
+            <h2>🇺🇸 EUA</h2>
+            <p><strong>Sistema:</strong> Privado</p>
+            <ul>
+                <li>Tecnologia avançada</li>
+                <li>Hospitais modernos</li>
+                <li>Custos elevados</li>
+                <li>Sem cobertura universal</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🇨🇦 Canadá</h2>
+            <p><strong>Sistema:</strong> Público</p>
+            <ul>
+                <li>Cobertura universal</li>
+                <li>Boa qualidade</li>
+                <li>Financiado por impostos</li>
+                <li>Filas para especialistas</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🇯🇵 Japão</h2>
+            <p><strong>Sistema:</strong> Universal</p>
+            <ul>
+                <li>Alta expectativa de vida</li>
+                <li>Atendimento eficiente</li>
+                <li>Hospitais modernos</li>
+                <li>Custos parcialmente compartilhados</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <table>
+        <tr>
+            <th>País</th>
+            <th>Tipo de Sistema</th>
+            <th>Cobertura</th>
+            <th>Expectativa de Vida</th>
+        </tr>
+        <tr>
+            <td>Brasil</td>
+            <td>SUS</td>
+            <td>Universal</td>
+            <td>76 anos</td>
+        </tr>
+        <tr>
+            <td>EUA</td>
+            <td>Privado</td>
+            <td>Parcial</td>
+            <td>77 anos</td>
+        </tr>
+        <tr>
+            <td>Canadá</td>
+            <td>Público</td>
+            <td>Universal</td>
+            <td>82 anos</td>
+        </tr>
+        <tr>
+            <td>Japão</td>
+            <td>Universal</td>
+            <td>Universal</td>
+            <td>85 anos</td>
+        </tr>
+    </table>
+
+</div>
+
+<footer>
+    <p>Projeto HTML para GitHub Pages • 2026</p>
+</footer>
+
 </body>
 </html>
